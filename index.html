@@ -3,11 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mohamed Rashin | Developer</title>
+  <title>Mohamed Rashin | IT Support Specialist, Singapore</title>
+  <meta name="description" content="Mohamed Rashin, IT Support Specialist in Singapore with 2 years of hands-on POS, retail application, hardware and network support across 4 retail outlets.">
 
   <!-- STYLE: colors, fonts and layout -->
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: "Segoe UI", Arial, sans-serif;
@@ -16,7 +18,7 @@
       line-height: 1.6;
     }
 
-    .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+    .container { max-width: 860px; margin: 0 auto; padding: 0 20px; }
 
     /* Top menu */
     nav {
@@ -24,20 +26,22 @@
       padding: 15px 0;
       position: sticky;
       top: 0;
+      z-index: 10;
     }
-    nav .container { display: flex; justify-content: space-between; align-items: center; }
+    nav .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
     nav .logo { font-weight: bold; font-size: 20px; color: #38bdf8; }
-    nav a { color: #e2e8f0; text-decoration: none; margin-left: 20px; }
+    nav a { color: #e2e8f0; text-decoration: none; margin-left: 18px; }
     nav a:hover { color: #38bdf8; }
 
-    /* Big welcome section */
-    header { text-align: center; padding: 100px 0 80px; }
-    header h1 { font-size: 44px; margin-bottom: 10px; }
+    /* Welcome section */
+    header { text-align: center; padding: 90px 0 70px; }
+    header h1 { font-size: 44px; margin-bottom: 6px; }
     header h1 span { color: #38bdf8; }
-    header p { font-size: 20px; color: #94a3b8; }
+    header .role { font-size: 22px; color: #e2e8f0; }
+    header .tagline { font-size: 17px; color: #94a3b8; margin-top: 8px; }
+    .buttons { margin-top: 30px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
     .button {
       display: inline-block;
-      margin-top: 30px;
       padding: 12px 28px;
       background: #38bdf8;
       color: #0f172a;
@@ -46,32 +50,54 @@
       border-radius: 8px;
     }
     .button:hover { background: #7dd3fc; }
+    .button.outline { background: transparent; color: #38bdf8; border: 2px solid #38bdf8; }
+    .button.outline:hover { background: #1e293b; }
+
+    /* Quick facts under the header */
+    .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 40px; }
+    .fact { background: #1e293b; border-radius: 10px; padding: 16px; }
+    .fact strong { display: block; font-size: 26px; color: #38bdf8; }
+    .fact span { color: #94a3b8; font-size: 14px; }
 
     /* Sections */
     section { padding: 50px 0; border-top: 1px solid #1e293b; }
     section h2 { font-size: 28px; margin-bottom: 20px; color: #38bdf8; }
+    section p + p { margin-top: 12px; }
 
-    /* Skills boxes */
-    .skills { display: flex; flex-wrap: wrap; gap: 12px; }
+    /* Skill groups */
+    .skill-group { margin-bottom: 18px; }
+    .skill-group h3 { font-size: 16px; color: #e2e8f0; margin-bottom: 8px; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
     .skill {
       background: #1e293b;
-      padding: 10px 18px;
+      padding: 6px 14px;
       border-radius: 20px;
+      font-size: 14px;
     }
 
-    /* Project cards */
+    /* Cards: experience, education, projects */
     .card {
       background: #1e293b;
-      padding: 20px;
+      padding: 22px;
       border-radius: 10px;
       margin-bottom: 15px;
     }
-    .card h3 { margin-bottom: 5px; }
+    .card h3 { margin-bottom: 2px; }
+    .card .meta { color: #94a3b8; font-size: 14px; margin-bottom: 12px; }
     .card p { color: #94a3b8; }
+    .card ul { padding-left: 20px; color: #cbd5e1; }
+    .card li { margin-bottom: 6px; }
 
     a.link { color: #38bdf8; }
 
     footer { text-align: center; padding: 30px 0; color: #64748b; font-size: 14px; }
+
+    /* Phones */
+    @media (max-width: 600px) {
+      header h1 { font-size: 32px; }
+      .facts { grid-template-columns: 1fr; }
+      nav a { margin-left: 0; margin-right: 14px; }
+    }
   </style>
 </head>
 
@@ -84,6 +110,7 @@
       <div>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
       </div>
@@ -93,9 +120,20 @@
   <!-- WELCOME -->
   <header>
     <div class="container">
-      <h1>Hi, I'm <span>Mohamed Rashin</span> 👋</h1>
-      <p>Beginner developer · Learning Python &amp; Web</p>
-      <a class="button" href="https://github.com/RAZ-IN">See my GitHub</a>
+      <h1>Hi, I'm <span>Mohamed Rashin</span></h1>
+      <p class="role">IT Support Specialist · POS &amp; Application Support · IT Operations</p>
+      <p class="tagline">Keeping retail systems, POS and networks running in Singapore</p>
+      <div class="buttons">
+        <a class="button" href="#contact">Get in touch</a>
+        <a class="button outline" href="https://www.linkedin.com/in/mohamed-rashin-4590b3240">LinkedIn</a>
+        <a class="button outline" href="https://github.com/RAZ-IN">GitHub</a>
+      </div>
+
+      <div class="facts">
+        <div class="fact"><strong>2 years</strong><span>hands-on IT support</span></div>
+        <div class="fact"><strong>4 outlets</strong><span>retail &amp; grocery stores supported</span></div>
+        <div class="fact"><strong>B.Sc. + MCA</strong><span>Computer Science &amp; Computer Applications</span></div>
+      </div>
     </div>
   </header>
 
@@ -104,9 +142,13 @@
     <div class="container">
       <h2>About Me</h2>
       <p>
-        I'm a beginner developer based in Singapore, currently working at Zo Quest.
-        I'm learning Python, web development and machine learning, and I share
-        everything I build here.
+        I'm an IT support professional with 2 years of hands-on experience keeping POS systems,
+        retail applications and networks running across 4 retail and grocery outlets in Singapore.
+      </p>
+      <p>
+        I diagnose and fix POS, inventory-system, hardware and connectivity issues, and I prioritise
+        by business impact so stores keep trading. I work closely with store staff and external
+        vendors, and I keep clear incident records and IT asset documentation.
       </p>
     </div>
   </section>
@@ -114,13 +156,88 @@
   <!-- SKILLS -->
   <section id="skills">
     <div class="container">
-      <h2>What I'm Learning</h2>
-      <div class="skills">
-        <div class="skill">🐍 Python</div>
-        <div class="skill">🌐 HTML</div>
-        <div class="skill">🎨 CSS</div>
-        <div class="skill">🤖 Machine Learning</div>
-        <div class="skill">🔧 Git &amp; GitHub</div>
+      <h2>Skills</h2>
+
+      <div class="skill-group">
+        <h3>POS &amp; Retail Systems</h3>
+        <div class="skills">
+          <div class="skill">POS terminals</div>
+          <div class="skill">Billing software</div>
+          <div class="skill">Receipt printers</div>
+          <div class="skill">Barcode scanners</div>
+          <div class="skill">Payment peripherals</div>
+          <div class="skill">Inventory &amp; stock systems</div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Application Support</h3>
+        <div class="skills">
+          <div class="skill">Retail &amp; business apps</div>
+          <div class="skill">User access management</div>
+          <div class="skill">User guidance &amp; training</div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Hardware &amp; OS</h3>
+        <div class="skills">
+          <div class="skill">Desktops &amp; laptops</div>
+          <div class="skill">Printers &amp; peripherals</div>
+          <div class="skill">Windows 10/11</div>
+          <div class="skill">Windows Server (basic)</div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Networking</h3>
+        <div class="skills">
+          <div class="skill">LAN/WAN</div>
+          <div class="skill">Wi-Fi</div>
+          <div class="skill">Routers &amp; switches</div>
+          <div class="skill">Connectivity troubleshooting</div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>IT Operations</h3>
+        <div class="skills">
+          <div class="skill">Incident handling &amp; prioritisation</div>
+          <div class="skill">System monitoring</div>
+          <div class="skill">IT asset management</div>
+          <div class="skill">Technical documentation</div>
+          <div class="skill">Vendor coordination</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <h2>Experience</h2>
+      <div class="card">
+        <h3>System Administrator, Zo Quest</h3>
+        <div class="meta">Retail &amp; Grocery Operations · Singapore · January 2025 – Present</div>
+        <ul>
+          <li>First-line and on-site IT support for 4 retail outlets, as the main point of contact for store staff on hardware, software and connectivity issues.</li>
+          <li>Maintain and troubleshoot POS terminals and their peripherals (receipt printers, barcode scanners, payment devices) across all 4 outlets to minimise checkout downtime.</li>
+          <li>Support inventory and stock management applications, resolving errors that affect ordering, stock counts and daily sales.</li>
+          <li>Monitor and fix network issues across outlets, including Wi-Fi, routers and switches, to keep POS and back-office systems online.</li>
+          <li>Manage user accounts and system access, and guide staff on using business applications.</li>
+          <li>Coordinate with external vendors and service providers on hardware repairs, software faults and escalations.</li>
+          <li>Keep the IT asset inventory, incident reports and technical documentation up to date.</li>
+        </ul>
+      </div>
+
+      <h2 style="margin-top: 40px;">Education</h2>
+      <div class="card">
+        <h3>Master of Computer Applications (MCA)</h3>
+        <div class="meta">Crescent University · 2024</div>
+      </div>
+      <div class="card">
+        <h3>B.Sc. Computer Science</h3>
+        <div class="meta">A.V.C. College (Autonomous), Bharathidasan University · 2018 – 2022</div>
       </div>
     </div>
   </section>
@@ -130,17 +247,29 @@
     <div class="container">
       <h2>Projects</h2>
       <div class="card">
-        <h3>Personal Website</h3>
-        <p>This website! Built with HTML and CSS, hosted free on GitHub Pages.</p>
+        <h3>Asset Inventory Script (PowerShell)</h3>
+        <p>Scans Windows PCs and POS terminals and saves model, serial number, OS, disk, IP and MAC details to a CSV asset register. Flags low disk space and unreachable devices.
+          <a class="link" href="https://github.com/RAZ-IN/RAZ-IN.github.io/tree/main/toolkit/asset-inventory">View code →</a></p>
       </div>
       <div class="card">
-        <h3>💰 Expense Tracker</h3>
+        <h3>Incident Report Template</h3>
+        <p>A reusable incident record with a business-impact priority matrix (P1–P4) and a worked example of a POS card-payment outage.
+          <a class="link" href="https://github.com/RAZ-IN/RAZ-IN.github.io/tree/main/toolkit/incident-report">View template →</a></p>
+      </div>
+      <div class="card">
+        <h3>POS &amp; Network Troubleshooting Checklist</h3>
+        <p>First-line checks for tills, receipt printers, barcode scanners, payment terminals, store networks and stock apps, ordered from quickest to slowest.
+          <a class="link" href="https://github.com/RAZ-IN/RAZ-IN.github.io/tree/main/toolkit/pos-network-troubleshooting">View checklist →</a></p>
+      </div>
+      <div class="card">
+        <h3>Personal Website</h3>
+        <p>This website. Built from scratch with HTML and CSS and hosted on GitHub Pages.
+          <a class="link" href="https://github.com/RAZ-IN/RAZ-IN.github.io">View code →</a></p>
+      </div>
+      <div class="card">
+        <h3>Expense Tracker</h3>
         <p>A Python command-line app to record spending and see a summary by category, with a bar chart.
           <a class="link" href="https://github.com/RAZ-IN/expense-tracker">View code →</a></p>
-      </div>
-      <div class="card">
-        <h3>More coming soon...</h3>
-        <p>I'm building one new project every month.</p>
       </div>
     </div>
   </section>
@@ -149,12 +278,17 @@
   <section id="contact">
     <div class="container">
       <h2>Contact</h2>
-      <p>Find me on GitHub: <a class="link" href="https://github.com/RAZ-IN">github.com/RAZ-IN</a></p>
+      <p>I'm open to IT Support, Application Support and IT Operations roles in Singapore.</p>
+      <p>
+        Email: <a class="link" href="mailto:mohamedrashin10@gmail.com">mohamedrashin10@gmail.com</a><br>
+        LinkedIn: <a class="link" href="https://www.linkedin.com/in/mohamed-rashin-4590b3240">linkedin.com/in/mohamed-rashin-4590b3240</a><br>
+        GitHub: <a class="link" href="https://github.com/RAZ-IN">github.com/RAZ-IN</a>
+      </p>
     </div>
   </section>
 
   <footer>
-    © 2026 Mohamed Rashin · Made with HTML &amp; CSS
+    © 2026 Mohamed Rashin · Singapore
   </footer>
 
 </body>
