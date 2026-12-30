@@ -1,0 +1,7 @@
+# Real logs contain usernames and addresses, so never upload them.
+# Only the made-up files in samples/ are allowed.
+*.log
+*.csv
+*.json
+!samples/*
+__pycache__/
