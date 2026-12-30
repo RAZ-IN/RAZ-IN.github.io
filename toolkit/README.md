@@ -5,6 +5,7 @@ Practical scripts and templates based on day-to-day IT support for retail and gr
 | Tool | What it does |
 |---|---|
 | [Asset inventory script](asset-inventory/) | PowerShell script that collects hardware, OS, disk and network details from Windows PCs into a CSV asset register |
+| [Failed login detector](failed-login-detector/) | Python tool that reads Linux and Windows login logs and flags likely password attacks |
 | [Incident report template](incident-report/) | A clear, reusable incident record with a priority matrix and a worked POS outage example |
 | [POS & network troubleshooting checklist](pos-network-troubleshooting/) | Step-by-step first-line checks for checkout, printer, scanner, payment and connectivity faults |
 
